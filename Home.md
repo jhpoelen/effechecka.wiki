@@ -1,6 +1,6 @@
 Welcome to the effechecka wiki!
 
-Effechecka is a service that help build taxonomic checklists given spatial, taxonomic or trait constraints. 
+Effechecka is a service that builds taxonomic checklists given spatial, taxonomic or trait constraints. 
 
 ## similar projects
 ### Map of Life
