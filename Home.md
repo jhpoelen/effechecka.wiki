@@ -8,7 +8,7 @@ Effechecka is a service that help build taxonomic checklists given spatial, taxo
 
 Taxon lists can be generated from a point/radius and a short lists of higher taxonomic ranks: Birds, "NA" Freshwater Fishes, "NA" Reptiles, Amphibians and Mammals. For some reason, GBIF is not included in the search results. Also, the result can be downloaded as a csv file. It wasn't clear whether the service can be invoked programmatically using a web data api. 
 
-At time of writing, the GitHub repository at https://github.com/MapofLife seems to have a variety of repositories with ranging activity levels (e.g. https://github.com/MapofLife/vernacular-names seems to be active (last commit in June 2015), while others https://github.com/MapofLife/MOL haven't seen any activity for about a year (last commit in May 2014). 
+At time of writing, the GitHub repository at https://github.com/MapofLife seems to have a variety of repositories with ranging activity levels (e.g. https://github.com/MapofLife/vernacular-names seems to be active (last commit in June 2015), while others like https://github.com/MapofLife/MOL haven't seen any activity for about a year (last commit in May 2014). 
 
 
 
