@@ -4,11 +4,13 @@ Effechecka is a service that builds taxonomic checklists given spatial, taxonomi
 
 ## similar projects
 ### Map of Life
-[Map of Life](http://mol.org) provides a tool called [Species by location](http://map.mol.org/lists). The technology stack is Google App Engine (proprietary), Google Earth Engine (proprietary) and CartoDB (proprietary cloud service built on PostGIS). Map of Life data statistics indicate that it contains a bunch of occurrence data  (~380M records, ~930k species, includes GBIF, eBird as well as other [data sources](http://mol.org/about/data-stats)). Taxon names seem to be *linked to wikipedia by name*, not sure about links to taxonomic web resources. 
+[Map of Life](http://mol.org) [1](http://dx.doi.org/10.1016/j.tree.2011.09.007) provides a tool called [Species by location](http://map.mol.org/lists). The technology stack is Google App Engine (proprietary), Google Earth Engine (proprietary) and CartoDB (proprietary cloud service built on PostGIS). Map of Life data statistics indicate that it contains a bunch of occurrence data  (~380M records, ~930k species, includes GBIF, eBird as well as other [data sources](http://mol.org/about/data-stats)). Taxon names seem to be *linked to wikipedia by name*, not sure about links to taxonomic web resources. 
 
 Taxon lists can be generated from a point/radius and a short lists of higher taxonomic ranks: Birds, "NA" Freshwater Fishes, "NA" Reptiles, Amphibians and Mammals. For some reason, GBIF is not included in the search results. Also, the result can be downloaded as a csv file. It wasn't clear whether the service can be invoked programmatically using a web data api. 
 
 At time of writing, the GitHub repository at https://github.com/MapofLife seems to have a variety of repositories with ranging activity levels (e.g. https://github.com/MapofLife/vernacular-names seems to be active (last commit in June 2015), while others like https://github.com/MapofLife/MOL haven't seen any activity for about a year (last commit in May 2014). 
+
+[1] Jetz, W., McPherson, J.M. & Guralnick, R.P., 2012. Integrating biodiversity distribution knowledge: toward a global map of life. Trends in Ecology & Evolution, 27(3), pp.151–159. Available at: http://dx.doi.org/10.1016/j.tree.2011.09.007 .
 
 
 
