@@ -2,6 +2,16 @@ Welcome to the effechecka wiki!
 
 Effechecka is a service that builds taxonomic checklists given spatial, taxonomic or trait constraints. 
 
+## Components
+Effechecka consists of four components:
+
+1. [Effechecka Web Page](https://github.com/jhpoelen/effechecka/tree/gh-pages). Interfaces with users. Technologies used include html, css, javascript, npm, and leaflet. Hosted at http://jhpoelen.github.io/effechecka .
+1. [Effechecka Web Service](https://github.com/jhpoelen/effechecka). The service allows to request and retrieve checklists. Technologies include scala, spray-can. Hosted on a server generously provided iDigBio. 
+1. [Apache Cassandra](http://cassandra.apache.org). Used to store requests and checklists. Hosted on a server generously provided iDigBio. 
+1. [Apache Spark](http://spark.apache.org). Used to sift through large occurrence archives to collect appropriate checklist items. Hosted on a server generously provided iDigBio. 
+
+
+
 ## similar projects
 ### Map of Life
 [Map of Life](http://mol.org) [[1](http://dx.doi.org/10.1016/j.tree.2011.09.007)], aka MappingLife, provides a tool called [Species by location or Species List Tool](http://map.mol.org/lists). The technology stack is Google App Engine (proprietary), Google Earth Engine (proprietary) and CartoDB (proprietary cloud service built on PostGIS). Map of Life data statistics indicate that it contains a bunch of occurrence data  (~380M records, ~930k species, includes GBIF, eBird as well as other [data sources](http://mol.org/about/data-stats)). Taxon names seem to be *linked to wikipedia by name*, not sure about links to taxonomic web resources. 
