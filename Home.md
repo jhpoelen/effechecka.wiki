@@ -5,7 +5,7 @@ Effechecka is a service that builds taxonomic checklists given spatial, taxonomi
 ## Components
 Effechecka consists of four components:
 
-1. [Effechecka Web Page](https://github.com/jhpoelen/effechecka/tree/gh-pages). Interfaces with users. Technologies used include html, css, javascript, npm, and leaflet. Hosted at http://jhpoelen.github.io/effechecka .
+1. [Effechecka Web Page](https://github.com/effechecka/effechecka.github.io). Interfaces with users. Technologies used include html, css, javascript, npm, and leaflet. Hosted at http://effechecka.org .
 1. [Effechecka Web Service](https://github.com/jhpoelen/effechecka). The service allows to request and retrieve checklists. Technologies include scala, spray-can. Hosted on a server generously provided iDigBio. 
 1. [Apache Cassandra](http://cassandra.apache.org). Used to store requests and checklists. Hosted on a server generously provided iDigBio. For more information about the Web API see: Effechecka [[API]].
 1. [Apache Spark](http://spark.apache.org) + [iDigBio Spark Job](https://github.com/idigbio-api-hackathon/idigbio-spark). Used to sift through large occurrence archives to collect and store requested checklists. Hosted on a server generously provided iDigBio. 
