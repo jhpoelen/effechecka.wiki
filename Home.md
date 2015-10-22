@@ -22,5 +22,9 @@ At time of writing, the GitHub repository at https://github.com/MapofLife seems 
 
 [1] Jetz, W., McPherson, J.M. & Guralnick, R.P., 2012. Integrating biodiversity distribution knowledge: toward a global map of life. Trends in Ecology & Evolution, 27(3), pp.151–159. Available at: http://dx.doi.org/10.1016/j.tree.2011.09.007 .
 
+## Vascan by Canadensis
+The Vescan allows for creating checklists of by plant groups, regions (restricted to Canada, Greenland or Saint Pierre and Miquelon), and habits (e.g. vine, scrub, tree).
+
+See http://data.canadensys.net/vascan/checklist . 
 
 
