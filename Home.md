@@ -27,4 +27,9 @@ The Vescan allows for creating checklists of by plant groups, regions (restricte
 
 See http://data.canadensys.net/vascan/checklist . 
 
+## eBird Places
+Provides bird species list for given administrative area http://ebird.org/ebird/places?yr=all&m= .
+
+## iNaturalist places
+Provides a species guide for a specific location. http://www.inaturalist.org/places .
 
