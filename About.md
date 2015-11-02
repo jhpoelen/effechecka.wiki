@@ -1,6 +1,6 @@
 
 #introduction
-The purpose of Effechecka is to create, save, export and follow checklists given specific spatial, taxonomic and trait constraints using data sources including, but not limited to, [GBIF](http://www.gbif.org/), [iDigBio](https://www.idigbio.org/) and [EOL TraitBank](http://eol.org/data_search). Example checklists include small birds and mammals of the San Francisco Bay Area and big sharks of the Gulf of Mexico. Matthew Collins of iDigBio presented a poster at TDWG 2015 in Nairobi, Kenia on the topic of whole dataset analysis and used Effechecka as an example.
+The purpose of Effechecka is to create, save, export and follow checklists given specific spatial, taxonomic and trait constraints using data sources including, but not limited to, [GBIF](http://www.gbif.org/), [iDigBio](https://www.idigbio.org/) and [EOL TraitBank](http://eol.org/data_search). Example checklists include small birds and mammals of the San Francisco Bay Area and big sharks of the Gulf of Mexico. Matthew Collins of iDigBio presented a [poster](https://www.idigbio.org/content/whole-dataset-analyses-using-apache-spark) at TDWG 2015 in Nairobi, Kenia on the topic of whole dataset analysis and used Effechecka as an example.
 
 Currently, spatial, taxonomic and trait constraints are supported. In the future, we'll be adding the ability to save a checklist into an EOL collection. Also, we are working on a feature to help notify followers when a checklist (or the underlying data) change. Want to know more? Please open an issue or yell really loudly.
 
