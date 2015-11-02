@@ -1,0 +1,39 @@
+This page contains an explanation of what effechecka is all about.
+
+#introduction
+The purpose of Effechecka is to create, save, export and follow checklists given specific spatial, taxonomic and trait constraints using data sources including, but not limited to, GBIF, iDigBio and EOL TraitBank. Example checklists include small birds and mammals of the San Francisco Bay Area and big sharks of the Gulf of Mexico. Matthew Collins of iDigBio presented a poster at TDWG 2015 in Nairobi, Kenia on the topic of whole dataset analysis and used Effechecka as an example.
+
+Currently, spatial, taxonomic and trait constraints are supported. In the future, we'll be adding the ability to save a checklist into an EOL collection. Also, we are working on a feature to help notify followers when a checklist (or the underlying data) change. Want to know more? Please open an issue or yell really loudly.
+
+This project is supported by the Encyclopedia of Life and (partly) runs on iDigBio servers.
+
+*A working prototype. Name is derived from "even checken," Dutch for "let's have a look."
+
+
+#spatial selector
+The spatial selector specifies an area of interest. Currently, only a rectangular selection is supported for sake of simplicity, but underlying algorithms can use any arbitary WKT string.
+
+#taxon selector
+The taxon selector specifies the taxa of interest. Scientific (i.e. latin) names can be added using the taxon lookup. The lookup lists taxa, including their higher order ranks, similar to the provided scientific or common name.
+
+#trait selector
+The trait selector is used to select those taxa (e.g. species) that have a specific trait or traits.
+
+syntax: [trait] [operator] [value] [(optional)unit]
+
+Currently only bodyMass is a supported trait. Supported operators are: > (greaterThan), < (lessThan), =, and == (equals). Units g (i.e. grams) and kg (i.e. kilograms) are available. We expect to include more traits in 2015 - 2016.
+
+Examples:
+
+    bodyMass > 50 kg
+    bodyMass < 11.2 g
+    bodyMass == 32 g
+
+A trait selector "bodyMass > 2.7 kg" can be specified to include only taxa that have a body mass above 2.7 kilograms.
+
+If no unit is specified (e.g. kg or g), the trait selector does a string comparison when the operator == (or equals) is used. So, if a source reports a value of "2.7" for the measurement body weight of the Black Vulture (Coragyps atratus) and the trait selector does *not* specify a unit, then "bodyMass == 2.7" will include the Black Vulture, but "bodyMass == 2.70" will *not*. However, when including the unit (e.g. "bodyMass == 2.70 kg"), the Black Vulture will be selected.
+
+#checklist
+Checklists contain distinct taxa ordered by frequency of occurrence and are built directly from iDigBio's Darwin Core Archive (~15M specimen records). We are planning to add EOL's TraitBank and GBIF in 2015-2016
+
+By clicking on "request checklist", the specified spatial, taxonomic and trait selectors are used to generate an ordered checklist of unique taxa: the most frequently occuring taxa with given constraints appear first. If the checklist has not been calculated before, the checklist generation may take several minutes. Please click the refresh button to check for results. See Checklist Processing Dashboard for checklist calculation status.
