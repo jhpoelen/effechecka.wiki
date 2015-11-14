@@ -38,3 +38,6 @@ Checklists contain distinct taxa ordered by frequency of occurrence and are buil
 By clicking on "request checklist", the specified spatial, taxonomic and trait selectors are used to generate an ordered checklist of unique taxa: the most frequently occuring taxa with given constraints appear first. If the checklist has not been calculated before, the checklist generation may take several minutes. Please click the refresh button to check for results. See [Checklist Processing Dashboard](http://apihack-c18.idigbio.org:8080) for checklist calculation status.
 
 You can access your full checklist in several download formats, or if you have a user account on EOL, you can publish it there as a Collection. Currently capacity limits confine these to relatively small collections, so attempts at collections greater than 50 taxa may fail; we're working on this.
+
+#saving as eol collection
+In addition to downloading a checklist as a csv or json file, you can save a checklist to an [eol collection](http://eol.org/collections/113457). This links the checklist items to taxon pages that are available on the [Encyclopedia of Life](http://eol.org). 
