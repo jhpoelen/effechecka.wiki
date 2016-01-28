@@ -35,7 +35,7 @@ If no unit is specified (e.g. kg or g), the trait selector does a string compari
 #checklist
 Checklists contain distinct taxa ordered by frequency of occurrence and are built directly from iDigBio's Darwin Core Archive (~15M specimen records). Filters are available by taxonomic group and body size. We are planning to add more trait filters from EOL's TraitBank, and additional occurrence records from GBIF in 2015-2016.
 
-By clicking on "request checklist", the specified spatial, taxonomic and trait selectors are used to generate an ordered checklist of unique taxa: the most frequently occuring taxa with given constraints appear first. If the checklist has not been calculated before, the checklist generation may take several minutes. Please click the refresh button to check for results. See [Checklist Processing Dashboard](http://apihack-c18.idigbio.org:8080) for checklist calculation status.
+By clicking on "request checklist", the specified spatial, taxonomic and trait selectors are used to generate an ordered checklist of unique taxa: the most frequently occuring taxa with given constraints appear first. If the checklist has not been calculated before, the checklist generation may take several minutes. Please click the refresh button to check for results. See [Checklist Processing Dashboard](http://apihack-c18.idigbio.org:8083) for checklist calculation status.
 
 You can access your full checklist in several download formats, or if you have a user account on EOL, you can publish it there as a Collection. Currently capacity limits confine these to relatively small collections, so attempts at collections greater than 50 taxa may fail; we're working on this.
 
