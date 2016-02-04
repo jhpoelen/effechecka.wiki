@@ -10,7 +10,7 @@ Effechecka consists of four components:
 1. [Apache Cassandra](http://cassandra.apache.org). Used to store requests and checklists. Hosted on a server generously provided iDigBio. For more information about the Web API see: Effechecka [[API]].
 1. [Apache Spark](http://spark.apache.org) + [iDigBio Spark Job](https://github.com/idigbio-api-hackathon/idigbio-spark). Used to sift through large occurrence archives to collect and store requested checklists. Hosted on a server generously provided iDigBio. 
 
-As of Jan 2016, the Web Service, Cassandra and Apache Spark run in a [Apache Mesos](http://apihack-c18.idigbio.org:5050) cluster with [Marathon](http://apihack-c18.idigbio.org:8082/). Some [cluster notes](https://github.com/gimmefreshdata/freshdata/wiki/cluster-notes) for setup notes and [marathon job config](https://github.com/jhpoelen/effechecka/blob/master/marathon.json) to show how to launch a long running task in a cluster.
+As of Jan 2016, the Web Service, Cassandra and Apache Spark run in a [Apache Mesos](http://mesos.apache.org) cluster with [Marathon](https://github.com/mesosphere/marathon). Some [cluster notes](https://github.com/gimmefreshdata/freshdata/wiki/cluster-notes) for setup notes and [marathon job config](https://github.com/jhpoelen/effechecka/blob/master/marathon.json) to show how to launch a long running task in a cluster.
 
 ![](https://raw.githubusercontent.com/jhpoelen/effechecka/master/assets/checklistGenerationProcess.dot.png)
 
