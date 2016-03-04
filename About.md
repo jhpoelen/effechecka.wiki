@@ -33,7 +33,7 @@ A trait selector "bodyMass > 2.7 kg" can be specified to include only taxa that 
 If no unit is specified (e.g. kg or g), the trait selector does a string comparison when the operator == (or equals) is used. So, if a source reports a value of "2.7" for the measurement body weight of the Black Vulture (Coragyps atratus) and the trait selector does *not* specify a unit, then "bodyMass == 2.7" will include the Black Vulture, but "bodyMass == 2.70" will *not*. However, when including the unit (e.g. "bodyMass == 2.70 kg"), the Black Vulture will be selected.
 
 #checklist
-Checklists contain distinct taxa ordered by frequency of occurrence and are built directly from iDigBio's Darwin Core Archive (~15M specimen records). Filters are available by taxonomic group and body size. We are planning to add more trait filters from EOL's TraitBank, and additional occurrence records from GBIF in 2015-2016.
+Checklists contain distinct taxa ordered by frequency of occurrence and are built directly from iDigBio's Darwin Core Archive (~15M specimen records) and an Global Biodiversity Information Facility (GBIF) archive. Filters are available by taxonomic group and body size. On [request](https://github.com/jhpoelen/effechecka/issues/new), we can add more occurrence or trait datasources.
 
 By clicking on "request checklist", the specified spatial, taxonomic and trait selectors are used to generate an ordered checklist of unique taxa: the most frequently occuring taxa with given constraints appear first. If the checklist has not been calculated before, the checklist generation may take several minutes. Please click the refresh button to check for results. See [Checklist Processing Dashboard](http://apihack-c18.idigbio.org:5050) for checklist calculation status.
 
