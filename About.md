@@ -40,4 +40,4 @@ By clicking on "request checklist", the specified spatial, taxonomic and trait s
 You can access your full checklist in several download formats, or if you have a user account on EOL, you can publish it there as a Collection. Currently capacity limits confine these to relatively small collections, so attempts at collections greater than 50 taxa may fail; we're working on this.
 
 #saving as eol collection
-In addition to downloading a checklist as a csv or json file, you can save a checklist to an [eol collection](http://eol.org/collections/113457). This links the checklist items to taxon pages that are available on the [Encyclopedia of Life](http://eol.org). 
+In addition to downloading a checklist as a csv or json file, you can save a checklist to an [eol collection](http://eol.org/collections/113457). This links the checklist items to taxon pages that are available on the [Encyclopedia of Life](http://eol.org). To save a checklist, [Generate an EOL API key](http://eol.org/info/api_overview), specify how many items you'd like to limit the collection to, provide a title and description for the collection and click "save as EOL collection". 
