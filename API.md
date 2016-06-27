@@ -4,7 +4,7 @@ This page describes the pre-alpha version of the effechecka web api. This servic
 Retrieves (or requests) a checklist given spatio-taxonomic constraints. The checklist is ordered in decreasing frequency of occurrence..
 
 ##url pattern
-```http://apihack-c18.idigbio.org:8888/checklist?taxonSelector=[taxon list]&wktString=[wkt string]&limit=[number of checklist items]```
+```http://api.effechecka.org/checklist?taxonSelector=[taxon list]&wktString=[wkt string]&limit=[number of checklist items]```
 
 where:
 taxonSelector - comma separated list of focal taxa
@@ -12,7 +12,7 @@ wktString - a wktString that specifies a geographic area.
 limit - number of checklist items to retrieve
 
 ## url example
-http://apihack-c18.idigbio.org:8888/checklist?limit=20&taxonSelector=Aves%2CInsecta&wktString=ENVELOPE(-72.147216796875%2C-69.949951171875%2C43.11702412135048%2C41.49212083968776)&
+http://api.effechecka.org/checklist?limit=20&taxonSelector=Aves%2CInsecta&wktString=ENVELOPE(-72.147216796875%2C-69.949951171875%2C43.11702412135048%2C41.49212083968776)&
 
 
 
